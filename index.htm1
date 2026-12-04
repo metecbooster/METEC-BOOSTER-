@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>METEC BOOSTER</title>
+<style>
+body{font-family:Arial;background:#101827;color:white;margin:0;padding:20px}
+header{text-align:center;background:#087d65;padding:25px;border-radius:15px}
+h1{color:#fff}
+.card{background:#1e293b;padding:18px;margin:15px 0;border-radius:12px}
+button{background:#08a879;color:white;border:0;padding:13px;border-radius:8px;width:100%;font-size:16px}
+input,textarea{width:95%;padding:12px;margin:8px 0;border-radius:7px;border:0}
+</style>
+</head>
+<body>
+<header>
+<h1>METEC BOOSTER</h1>
+<p>La puissance du marketing digital</p>
+</header>
+<div class="card">
+<h2>Nos services</h2>
+<p>🚀 Promotion sur les réseaux sociaux</p>
+<p>📢 Gestion des campagnes publicitaires</p>
+<p>📅 Automatisation des publications</p>
+<p>📊 Suivi des performances</p>
+</div>
+<div class="card">
+<h2>Demander un service</h2>
+<input id="nom" placeholder="Votre nom">
+<input id="contact" placeholder="Votre numéro WhatsApp">
+<textarea id="message" placeholder="Quel service souhaitez-vous ?"></textarea>
+<button onclick="envoyer()">Envoyer ma demande</button>
+</div>
+<script>
+function envoyer(){
+let n=document.getElementById('nom').value;
+let c=document.getElementById('contact').value;
+let m=document.getElementById('message').value;
+if(!n||!c||!m){alert("Remplissez tous les champs");return;}
+alert("Merci "+n+" ! Votre demande est prête.");
+}
+</script>
+</body>
+</html>
